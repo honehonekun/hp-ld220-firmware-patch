@@ -1,5 +1,6 @@
 
 # HP LD220-HP Firmware Patch Script
+![image](test.jpg)
 
 [Japanese](https://github.com/honehonekun/hp-ld220-firmware-patch/blob/main/README_ja.md)
 
