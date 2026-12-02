@@ -1,5 +1,5 @@
 # HP LD220-HP ファームウェア修正スクリプト
-![image](test.jpg)
+<img src="test.jpg" alt="image" width="300">
 
 [英語](https://github.com/honehonekun/hp-ld220-firmware-patch/blob/main/README.md)
 
