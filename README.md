@@ -87,6 +87,7 @@ The patched firmware has been tested on one LD220-HP unit. Recovery from a faile
 
 Before running the test script, check the serial port number and modify the script as necessary.
 
+```pip install pyserial```
 Connect the LD220, configure the correct serial port number, and run [vfdtest.py](https://github.com/honehonekun/hp-ld220-firmware-patch/blob/main/vfdtest.py).
 
 The script allows you to perform various display tests.

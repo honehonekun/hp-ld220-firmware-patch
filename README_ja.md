@@ -77,6 +77,7 @@ Get-FileHash -Algorithm SHA256 .\HP_LD220_15.00.6-user-glyphs-tagged-only.bin
 
 実行前にシリアルポートの番号を確認し、スクリプトを適宜変更してください。
 
+```pip install pyserial```
 LD220を接続し、適切なシリアルポート番号に変更した状態で、[vfdtest.py](https://github.com/honehonekun/hp-ld220-firmware-patch/blob/main/vfdtest.py)を実行してください。
 
 各種テストが行えます。
